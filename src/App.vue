@@ -36,4 +36,10 @@
     fill: #999999!important;
 }
 
+.dn-container {
+    background-color: #F7F7F7;
+    padding: 20px;
+    border-radius: 20px;
+}
+
 </style>

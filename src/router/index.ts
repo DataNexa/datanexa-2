@@ -9,6 +9,26 @@ const router = createRouter({
       name: 'home',
       component: HomeView,
     },
+    {
+      path: '/monitoramentos',
+      name: 'monitoramentos',
+      component: () => import('@/views/MonitoramentosView.vue'),
+    },
+    {
+      path: '/configuracoes',
+      name: 'configuracoes',
+      component: () => import('@/views/ConfiguracoesView.vue'),
+    },
+    {
+      path: '/user',
+      name: 'user',
+      component: () => import('@/views/UserView.vue'),
+    },
+    {
+      path: '/monitoramento/novo',
+      name: 'novo-monitoramento',
+      component: () => import('@/views/NovoMonitoramentoView.vue'),
+    }
     /**
      * 
     {

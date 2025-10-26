@@ -1,6 +1,6 @@
 <template>
 
-    <div class="container-fluid bg-dark">
+    <div class="container-fluid bg-dark-light">
         
         <div class="row">
 
@@ -8,7 +8,7 @@
                 <MenuComponent @onFechadoAberto="onchange"/>
             </div>
 
-            <div :class="`col-9 col-lg-${fechado ? '11' : '10'}`">
+            <div :class="`col-9 col-lg-${fechado ? '11' : '10'} mt-3`">
                 <router-view />
             </div>
 
@@ -44,10 +44,6 @@
 </script>
 
 <style scoped>
-
-.bg-dark {
-    background-color: #F0EFF5 !important;
-}
 
 .bg-light {
     background-color: #FAFAFC !important;
